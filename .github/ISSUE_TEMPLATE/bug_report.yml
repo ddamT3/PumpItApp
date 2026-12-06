@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report a reproducible application malfunction
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not include credentials, health data, account identifiers, cache files, unreviewed logs or personal screenshots."
+  - type: checkboxes
+    attributes:
+      label: Privacy
+      options:
+        - label: I have checked that my report contains no sensitive or personal data.
+          required: true
+  - type: input
+    attributes:
+      label: App version (REV)
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Android version
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Device model
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Description
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true

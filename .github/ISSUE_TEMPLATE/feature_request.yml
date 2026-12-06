@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest an application improvement
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not include credentials, health data, account identifiers, cache files, unreviewed logs or personal screenshots."
+  - type: checkboxes
+    attributes:
+      label: Privacy
+      options:
+        - label: I have checked that my request contains no sensitive or personal data.
+          required: true
+  - type: textarea
+    attributes:
+      label: Requested improvement
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Use case and benefit
+    validations:
+      required: true
